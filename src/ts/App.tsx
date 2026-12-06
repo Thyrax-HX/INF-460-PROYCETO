@@ -1,0 +1,33 @@
+import { BarraNavegacion } from './componentes/barra-navegacion'
+import { useRuta } from './hooks/useRuta'
+import { Catalogo } from './paginas/catalogo/Catalogo'
+import { Configuracion } from './paginas/configuracion/Configuracion'
+import { Contacto } from './paginas/contacto/Contacto'
+import { Inicio } from './paginas/inicio/Inicio'
+import { Nosotros } from './paginas/nosotros/Nosotros'
+import { Ofertas } from './paginas/ofertas/Ofertas'
+
+function App() {
+  const { ruta, navegar } = useRuta()
+
+  return (
+    <>
+      <BarraNavegacion ruta={ruta} navegar={navegar} />
+
+      <main className="contenido-principal">
+        {ruta === 'inicio' && <Inicio navegar={navegar} />}
+        {ruta === 'catalogo' && <Catalogo />}
+        {ruta === 'ofertas' && <Ofertas />}
+        {ruta === 'nosotros' && <Nosotros />}
+        {ruta === 'contacto' && <Contacto />}
+        {ruta === 'configuracion' && <Configuracion />}
+      </main>
+
+      <footer className="pie-pagina">
+        <p>© 2026 HexaMobile. Todos los derechos reservados.</p>
+      </footer>
+    </>
+  )
+}
+
+export default App

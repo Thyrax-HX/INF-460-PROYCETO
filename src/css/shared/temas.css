@@ -1,0 +1,33 @@
+/* temas utilizables*/
+:root,
+[data-theme="claro"] {
+  --bg-pagina: var(--blanco);
+  --bg-superficie: var(--gris-100);
+  --texto-principal: var(--gris-900);
+  --texto-secundario: var(--gris-600);
+  --borde-suave: var(--gris-200);
+  --acento-principal: var(--rojo-fuego);
+  --acento-hover: var(--rojo-profundo);
+}
+
+/* Tema oscuro */
+[data-theme="oscuro"] {
+  --bg-pagina: var(--gris-900);
+  --bg-superficie: var(--gris-800);
+  --texto-principal: var(--gris-100);
+  --texto-secundario: var(--gris-400);
+  --borde-suave: var(--gris-700);
+  --acento-principal: var(--rojo-fuego);
+  --acento-hover: var(--rojo-fuego);
+}
+
+/* Tema neón / noche */
+[data-theme="neon"] {
+  --bg-pagina: var(--purpura-oscuro);
+  --bg-superficie: var(--negro-especial);
+  --texto-principal: var(--blanco-claro);
+  --texto-secundario: var(--gris-300);
+  --borde-suave: var(--magenta-noche);
+  --acento-principal: var(--rosa-neon);
+  --acento-hover: var(--purpura-bruma);
+}

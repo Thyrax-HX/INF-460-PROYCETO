@@ -1,0 +1,55 @@
+/*========================================
+  La paleta de colores utilizada en la WEB
+========================================*/
+:root {
+  /*========================================
+  // BASE
+  ========================================*/
+  --negro-especial: #000000;
+  --blanco: #ffffff;
+  --blanco-claro: #e1eee0;
+
+  /*======================================
+  // GRISES
+  ======================================*/
+  --gris-100: #f5f5f5;
+  --gris-200: #e0e0e0;
+  --gris-300: #c7c7c7;
+  --gris-400: #a0a0a0;
+  --gris-500: #7a7a7a;
+  --gris-600: #4f4f4f;
+  --gris-700: #2c2c2c;
+  --gris-800: #1c1c1c;
+  --gris-900: #0a0a0a;
+
+  /*======================================
+  // PRIMARY
+  ======================================*/
+  --rojo-fuego: #d03a2c;
+  --rojo-profundo: #8b1a1a;
+
+  /*======================================
+  // SECONDARY
+  ======================================*/
+  --naranja-llama: #e07b39;
+
+  --rosa-neon: #ff4ba3;
+  --magenta-noche: #a1356b;
+
+  --purpura-oscuro: #3b0f3a;
+  --purpura-bruma: #6b3fa0;
+
+  --azul-digital: #1f28c8;
+
+  /* ======================================
+  // UI STATES
+  =======================================*/
+  --estado-exito: #00cc88;
+  --estado-alerta: #ffd700;
+  --estado-sutil: #aaffdd;
+  --estado-error: #ff4b4b;
+  --estado-warning: #ff9f00;
+  --estado-info: #1f8ef1;
+  --estado-disabled: #cccccc;
+  --estado-focus: #ff6f61;
+}

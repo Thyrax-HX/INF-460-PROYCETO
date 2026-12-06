@@ -1,0 +1,1 @@
+export { TarjetaCelular } from './TarjetaCelular'
