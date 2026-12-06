@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# imagenes no necesarias
+icon2.png
+icon3.png
+secundario.png
+main.png

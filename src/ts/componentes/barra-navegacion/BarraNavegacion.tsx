@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import logo from '../../../assets/main.svg'
+import logo from '../../../assets/icon.png'
 import { RUTAS } from '../../navegacion/rutas'
 import type { Ruta } from '../../navegacion/rutas'
 import { SelectorTema } from '../slector-tema'
