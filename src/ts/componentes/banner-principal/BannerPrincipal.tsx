@@ -20,8 +20,9 @@ export function BannerPrincipal({ navegar }: Props) {
           <button
             type="button"
             className="boton boton--primario"
+            onClick={() => navegar('galeria')}
           >
-            {t('inicio.verCatalogo')}
+            {t('inicio.verGaleria')}
           </button>
           <button
             type="button"

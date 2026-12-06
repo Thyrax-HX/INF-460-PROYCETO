@@ -22,8 +22,9 @@ export function Inicio({ navegar }: Props) {
           <button
             type="button"
             className="enlace-boton"
+            onClick={() => navegar('galeria')}
           >
-            {t('inicio.verTodos')}
+            {t('inicio.verGaleria')}
           </button>
         </div>
         <div className="rejilla-celulares">

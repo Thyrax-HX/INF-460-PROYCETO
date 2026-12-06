@@ -2,7 +2,6 @@ import type { Idioma } from '../contextos/contextoPreferencias'
 
 const es = {
   'nav.inicio': 'Inicio',
-  'nav.catalogo': 'Catálogo',
   'nav.ofertas': 'Ofertas',
   'nav.galeria': 'Galería',
   'nav.novedades': 'Novedades',
@@ -14,7 +13,6 @@ const es = {
   'a11y.abrirMenu': 'Abrir menú',
   'a11y.cerrarMenu': 'Cerrar menú',
   'a11y.marca': 'HexaMobile, ir al inicio',
-  'a11y.filtrarMarca': 'Filtrar por marca',
   'a11y.grupoTema': 'Seleccionar combinación de colores',
   'a11y.grupoIdioma': 'Seleccionar idioma',
   'a11y.grupoTipografia': 'Seleccionar tipo de letra',
@@ -22,15 +20,11 @@ const es = {
   'a11y.galeria': 'Galería de fotos',
   'a11y.mapa': 'Mapa de ubicación',
   'a11y.intro': 'Animación de bienvenida',
-  'a11y.ordenar': 'Ordenar resultados',
 
   'etiqueta.oferta': 'Oferta',
 
   'comun.cargando': 'Cargando…',
   'comun.reintentar': 'Reintentar',
-  'comun.verMas': 'Ver más',
-  'comun.cerrar': 'Cerrar',
-  'comun.sinResultados': 'No encontramos resultados.',
 
   'tema.claro': 'Claro',
   'tema.oscuro': 'Oscuro',
@@ -58,10 +52,9 @@ const es = {
   'inicio.titulo': 'Los mejores celulares, al mejor precio',
   'inicio.descripcion':
     'En HexaMobile encuentras los últimos modelos con garantía oficial, envíos a todo el país y planes de pago flexibles.',
-  'inicio.verCatalogo': 'Ver catálogo',
+  'inicio.verGaleria': 'Ver galería',
   'inicio.ofertasMes': 'Ofertas del mes',
   'inicio.destacados': 'Equipos destacados',
-  'inicio.verTodos': 'Ver todos',
   'inicio.envio': 'Envío gratis',
   'inicio.envioDesc': 'En compras mayores a $1,000 MXN.',
   'inicio.garantia': 'Garantía oficial',
@@ -70,19 +63,8 @@ const es = {
   'inicio.pagoDesc': 'Compra protegida y meses sin intereses.',
   'inicio.bannerTitulo': 'Estrena el celular que siempre quisiste',
   'inicio.bannerTexto':
-    'Hasta 18 meses sin intereses y envío gratis a todo México.',
+    'Hasta 18 meses sin intereses y envío gratis a todo Bolivia.',
   'inicio.bannerBoton': 'Descubrir ofertas',
-
-  'catalogo.titulo': 'Catálogo',
-  'catalogo.descripcion':
-    'Explora todos los celulares disponibles. Busca, filtra por marca y ordena por precio.',
-  'catalogo.buscar': 'Buscar por modelo o marca…',
-  'catalogo.todas': 'Todas',
-  'catalogo.ordenar': 'Ordenar por',
-  'catalogo.ordenRelevancia': 'Relevancia',
-  'catalogo.ordenMenor': 'Precio: menor a mayor',
-  'catalogo.ordenMayor': 'Precio: mayor a menor',
-  'catalogo.sinResultados': 'No encontramos equipos con esos criterios.',
 
   'ofertas.titulo': 'Ofertas',
   'ofertas.descripcion':
@@ -178,7 +160,6 @@ export type ClaveTraduccion = keyof typeof es
 
 const en: Record<ClaveTraduccion, string> = {
   'nav.inicio': 'Home',
-  'nav.catalogo': 'Catalog',
   'nav.ofertas': 'Deals',
   'nav.galeria': 'Gallery',
   'nav.novedades': 'What’s new',
@@ -190,7 +171,6 @@ const en: Record<ClaveTraduccion, string> = {
   'a11y.abrirMenu': 'Open menu',
   'a11y.cerrarMenu': 'Close menu',
   'a11y.marca': 'HexaMobile, go to home',
-  'a11y.filtrarMarca': 'Filter by brand',
   'a11y.grupoTema': 'Select color scheme',
   'a11y.grupoIdioma': 'Select language',
   'a11y.grupoTipografia': 'Select font family',
@@ -198,15 +178,11 @@ const en: Record<ClaveTraduccion, string> = {
   'a11y.galeria': 'Photo gallery',
   'a11y.mapa': 'Location map',
   'a11y.intro': 'Welcome animation',
-  'a11y.ordenar': 'Sort results',
 
   'etiqueta.oferta': 'Deal',
 
   'comun.cargando': 'Loading…',
   'comun.reintentar': 'Retry',
-  'comun.verMas': 'See more',
-  'comun.cerrar': 'Close',
-  'comun.sinResultados': 'No results found.',
 
   'tema.claro': 'Light',
   'tema.oscuro': 'Dark',
@@ -234,10 +210,9 @@ const en: Record<ClaveTraduccion, string> = {
   'inicio.titulo': 'The best phones, at the best price',
   'inicio.descripcion':
     'At HexaMobile you will find the latest models with official warranty, nationwide shipping and flexible payment plans.',
-  'inicio.verCatalogo': 'View catalog',
+  'inicio.verGaleria': 'View gallery',
   'inicio.ofertasMes': 'Monthly deals',
   'inicio.destacados': 'Featured phones',
-  'inicio.verTodos': 'See all',
   'inicio.envio': 'Free shipping',
   'inicio.envioDesc': 'On orders over $1,000 MXN.',
   'inicio.garantia': 'Official warranty',
@@ -246,19 +221,8 @@ const en: Record<ClaveTraduccion, string> = {
   'inicio.pagoDesc': 'Protected purchase and interest-free installments.',
   'inicio.bannerTitulo': 'Get the phone you always wanted',
   'inicio.bannerTexto':
-    'Up to 18 interest-free months and free shipping across Mexico.',
+    'Up to 18 interest-free months and free shipping across Bolivia.',
   'inicio.bannerBoton': 'Discover deals',
-
-  'catalogo.titulo': 'Catalog',
-  'catalogo.descripcion':
-    'Browse all available phones. Search, filter by brand and sort by price.',
-  'catalogo.buscar': 'Search by model or brand…',
-  'catalogo.todas': 'All',
-  'catalogo.ordenar': 'Sort by',
-  'catalogo.ordenRelevancia': 'Relevance',
-  'catalogo.ordenMenor': 'Price: low to high',
-  'catalogo.ordenMayor': 'Price: high to low',
-  'catalogo.sinResultados': 'We could not find phones with those criteria.',
 
   'ofertas.titulo': 'Deals',
   'ofertas.descripcion': 'Limited-time discounts on selected devices.',
