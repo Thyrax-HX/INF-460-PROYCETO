@@ -1,13 +1,15 @@
 /* temas utilizables*/
 :root,
 [data-theme="claro"] {
-  --bg-pagina: var(--blanco);
-  --bg-superficie: var(--gris-100);
+  --bg-pagina: var(--gris-100);
+  --bg-superficie: var(--blanco);
   --texto-principal: var(--gris-900);
   --texto-secundario: var(--gris-600);
-  --borde-suave: var(--gris-200);
+  --borde-suave: var(--gris-300);
   --acento-principal: var(--rojo-fuego);
   --acento-hover: var(--rojo-profundo);
+  --texto-sobre-acento: var(--blanco);
+  --sombra-tarjeta: 0 14px 30px rgba(10, 10, 20, 0.12);
 }
 
 /* Tema oscuro */
@@ -15,10 +17,12 @@
   --bg-pagina: var(--gris-900);
   --bg-superficie: var(--gris-800);
   --texto-principal: var(--gris-100);
-  --texto-secundario: var(--gris-400);
-  --borde-suave: var(--gris-700);
+  --texto-secundario: var(--gris-300);
+  --borde-suave: var(--gris-600);
   --acento-principal: var(--rojo-fuego);
-  --acento-hover: var(--rojo-fuego);
+  --acento-hover: var(--naranja-llama);
+  --texto-sobre-acento: var(--blanco);
+  --sombra-tarjeta: 0 14px 32px rgba(0, 0, 0, 0.55);
 }
 
 /* Tema neón / noche */
@@ -30,4 +34,6 @@
   --borde-suave: var(--magenta-noche);
   --acento-principal: var(--rosa-neon);
   --acento-hover: var(--purpura-bruma);
+  --texto-sobre-acento: #120016;
+  --sombra-tarjeta: 0 14px 32px rgba(255, 75, 163, 0.28);
 }

@@ -16,18 +16,29 @@ body {
   font-family: var(--tipografia-base);
   background-color: var(--bg-pagina);
   color: var(--texto-principal);
+  overflow-x: hidden;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 #root {
+  position: relative;
+  z-index: 0;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  overflow-wrap: anywhere;
+}
+
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a {
@@ -35,6 +46,8 @@ a {
 }
 
 .contenido-principal {
+  position: relative;
+  z-index: 1;
   flex: 1;
   width: 100%;
   max-width: 1120px;
@@ -43,6 +56,8 @@ a {
 }
 
 .pie-pagina {
+  position: relative;
+  z-index: 1;
   border-top: 1px solid var(--borde-suave);
   background-color: var(--bg-superficie);
   color: var(--texto-secundario);
@@ -161,7 +176,7 @@ a {
 
 .boton--primario {
   background-color: var(--acento-principal);
-  color: var(--blanco);
+  color: var(--texto-sobre-acento);
 }
 
 .boton--primario:hover {
@@ -196,7 +211,9 @@ a {
 
 .selector-tema {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 6px;
+  max-width: 100%;
   padding: 6px;
   border: 1px solid var(--borde-suave);
   border-radius: 999px;
@@ -208,6 +225,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
   padding: 8px 14px;
   border: none;
   border-radius: 999px;
@@ -231,12 +249,12 @@ a {
 
 .selector-tema__opcion--activa {
   background-color: var(--acento-principal);
-  color: var(--blanco);
+  color: var(--texto-sobre-acento);
 }
 
 .selector-tema__opcion--activa:hover {
   background-color: var(--acento-hover);
-  color: var(--blanco);
+  color: var(--texto-sobre-acento);
 }
 
 .selector-tema__muestra {

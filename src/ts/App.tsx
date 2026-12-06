@@ -16,6 +16,11 @@ function App() {
   return (
     <>
       <IntroBienvenida />
+      <div className="fondo-decorado" aria-hidden="true">
+        <span className="fondo-decorado__brillo fondo-decorado__brillo--1" />
+        <span className="fondo-decorado__brillo fondo-decorado__brillo--2" />
+        <span className="fondo-decorado__brillo fondo-decorado__brillo--3" />
+      </div>
       <BarraNavegacion ruta={ruta} navegar={navegar} />
 
       <main className="contenido-principal">

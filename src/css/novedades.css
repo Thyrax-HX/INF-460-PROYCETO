@@ -41,6 +41,7 @@
 .tarjeta-api {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   overflow: hidden;
   border: 1px solid var(--borde-suave);
   border-radius: 20px;
@@ -52,7 +53,7 @@
 .tarjeta-api:hover {
   transform: translateY(-5px);
   border-color: var(--acento-principal);
-  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.14);
+  box-shadow: var(--sombra-tarjeta);
 }
 
 .tarjeta-api__marco {
