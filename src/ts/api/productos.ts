@@ -18,13 +18,16 @@ type RespuestaProductos = {
 const URL_PRODUCTOS =
   'https://dummyjson.com/products/category/smartphones?limit=12'
 
-const formatoUsd = new Intl.NumberFormat('en-US', {
+const TIPO_CAMBIO_USD_BOB = 6.96
+
+const formatoBolivianos = new Intl.NumberFormat('es-BO', {
   style: 'currency',
-  currency: 'USD',
+  currency: 'BOB',
+  maximumFractionDigits: 0,
 })
 
-export function formatearPrecioApi(valor: number): string {
-  return formatoUsd.format(valor)
+export function formatearPrecioApi(valorUsd: number): string {
+  return formatoBolivianos.format(valorUsd * TIPO_CAMBIO_USD_BOB)
 }
 
 export async function obtenerSmartphones(
