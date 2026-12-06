@@ -8,7 +8,8 @@ INF-460 Desarrollo Web Front-End 2026.
 
 ## 1. Descripción general
 
-HexaMobile es una página web de una tienda de celulares con siete páginas navegables,
+HexaMobile es una página web de una tienda de celulares boliviana, ubicada en Potosí, con
+siete páginas navegables,
 diseño responsive, cambio de idioma (español/inglés), cambio de tipografía y tamaño de
 letra, tres combinaciones de color, galería de fotos, mapa de ubicación, formulario de
 contacto, consumo de una API pública y animaciones (incluida una animación de bienvenida
@@ -233,6 +234,15 @@ configuración adicional del servidor.
 - Degradado animado en el banner promocional.
 - Se respeta `prefers-reduced-motion` para accesibilidad.
 
+### 7.11 Datos de Bolivia
+
+- Los precios se muestran en **bolivianos (Bs)** con formato `es-BO`.
+- Los precios de la API (en dólares) se convierten a bolivianos con un tipo de cambio de
+  referencia antes de mostrarse.
+- El mapa, la dirección, el teléfono (`+591`) y el correo (`.bo`) corresponden a
+  **Potosí, Bolivia**.
+- Los envíos y la atención se describen para todo el país.
+
 ---
 
 ## 8. Funciones destacadas
@@ -245,8 +255,8 @@ configuración adicional del servidor.
 | `ProveedorPreferencias` | `contextos/ProveedorPreferencias.tsx` | Estado global y persistencia de preferencias |
 | `ProveedorTema` | `contextos/ProveedorTema.tsx` | Estado global y persistencia del tema |
 | `obtenerSmartphones()` | `api/productos.ts` | Consulta los celulares de DummyJSON |
-| `formatearPrecio()` | `datos/celulares.ts` | Formatea precios en MXN |
-| `formatearPrecioApi()` | `api/productos.ts` | Formatea precios de la API en USD |
+| `formatearPrecio()` | `datos/celulares.ts` | Formatea precios en bolivianos (Bs) |
+| `formatearPrecioApi()` | `api/productos.ts` | Convierte los precios de la API (USD) a bolivianos (Bs) |
 | `esRuta()` | `navegacion/rutas.ts` | Valida que una cadena sea una ruta válida |
 | `TarjetaCelular` | `componentes/tarjeta-celular` | Renderiza un celular con sus especificaciones |
 | `TarjetaGaleria` | `componentes/tarjeta-galeria` | Renderiza una foto con sus características |
