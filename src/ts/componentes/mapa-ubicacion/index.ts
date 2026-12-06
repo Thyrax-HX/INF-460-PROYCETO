@@ -1,0 +1,1 @@
+export { MapaUbicacion } from './MapaUbicacion'
