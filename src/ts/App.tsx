@@ -8,6 +8,7 @@ import { Contacto } from './paginas/contacto/Contacto'
 import { Galeria } from './paginas/galeria/Galeria'
 import { Inicio } from './paginas/inicio/Inicio'
 import { Nosotros } from './paginas/nosotros/Nosotros'
+import { Novedades } from './paginas/novedades/Novedades'
 import { Ofertas } from './paginas/ofertas/Ofertas'
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         {ruta === 'catalogo' && <Catalogo />}
         {ruta === 'ofertas' && <Ofertas />}
         {ruta === 'galeria' && <Galeria />}
+        {ruta === 'novedades' && <Novedades />}
         {ruta === 'nosotros' && <Nosotros />}
         {ruta === 'contacto' && <Contacto />}
         {ruta === 'configuracion' && <Configuracion />}
