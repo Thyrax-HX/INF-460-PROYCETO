@@ -8,10 +8,11 @@ INF-460 Desarrollo Web Front-End 2026.
 
 ## 1. Descripción general
 
-HexaMobile es una página web de una tienda de celulares con ocho páginas navegables,
+HexaMobile es una página web de una tienda de celulares con siete páginas navegables,
 diseño responsive, cambio de idioma (español/inglés), cambio de tipografía y tamaño de
 letra, tres combinaciones de color, galería de fotos, mapa de ubicación, formulario de
-contacto, consumo de una API pública y animaciones (incluida una animación de bienvenida).
+contacto, consumo de una API pública y animaciones (incluida una animación de bienvenida
+y un fondo decorado animado).
 
 Toda la interfaz está construida con componentes de React y estilos en CSS puro. La lógica
 está escrita en TypeScript.
@@ -105,7 +106,6 @@ src/
     │   └── rutas.ts        Definición de rutas
     ├── paginas/
     │   ├── inicio/
-    │   ├── catalogo/
     │   ├── ofertas/
     │   ├── galeria/
     │   ├── novedades/
@@ -118,12 +118,11 @@ src/
 
 ---
 
-## 5. Páginas (8)
+## 5. Páginas (7)
 
 | Página | Ruta | Contenido |
 | --- | --- | --- |
 | Inicio | `#/inicio` | Banner principal, equipos destacados, banner promocional y beneficios |
-| Catálogo | `#/catalogo` | Lista de celulares con búsqueda, filtro por marca y orden por precio |
 | Ofertas | `#/ofertas` | Equipos con descuento y ahorro total calculado |
 | Galería | `#/galeria` | Fotos de equipos con sus características |
 | Novedades | `#/novedades` | Productos obtenidos en tiempo real desde DummyJSON |
@@ -148,7 +147,7 @@ configuración adicional del servidor.
 6. **SelectorIdioma** — Selector español/inglés.
 7. **SelectorTipografia** — Selector de familia tipográfica.
 8. **SelectorTamano** — Selector de tamaño de letra (5 niveles).
-9. **TarjetaCelular** — Tarjeta de un celular del catálogo.
+9. **TarjetaCelular** — Tarjeta de un celular con imagen real y especificaciones.
 10. **TarjetaGaleria** — Tarjeta de una foto de la galería con características.
 11. **TarjetaApi** — Tarjeta de un producto obtenido de la API.
 12. **MapaUbicacion** — Mapa embebido de OpenStreetMap con enlace externo.
@@ -201,16 +200,23 @@ configuración adicional del servidor.
 
 ### 7.6 Mapa geográfico
 
-- Componente `MapaUbicacion` con un `iframe` de OpenStreetMap centrado en la Ciudad de
-  México y un enlace para abrir el mapa completo.
+- Componente `MapaUbicacion` con un `iframe` de OpenStreetMap centrado en el centro de
+  **Potosí, Bolivia**, y un enlace para abrir el mapa completo.
 
 ### 7.7 Formulario y manejo de listas
 
 - Formulario de contacto con nombre, correo y mensaje, y mensaje de éxito.
-- Catálogo con búsqueda por texto, filtro por marca y orden por precio (listas).
+- Inicio y Ofertas muestran listas de celulares con imagen, especificaciones y precios.
 - Galería y API muestran listas de datos con imágenes.
 
-### 7.8 Consumo de API
+### 7.8 Imágenes de los celulares
+
+- Cada celular de `src/ts/datos/celulares.ts` incluye una imagen real alojada en
+  Unsplash.
+- `TarjetaCelular` muestra la imagen con `loading="lazy"` y un respaldo automático
+  (`picsum.photos`) si la imagen original falla.
+
+### 7.9 Consumo de API
 
 - Archivo `src/ts/api/productos.ts`.
 - Endpoint: `https://dummyjson.com/products/category/smartphones?limit=12`.
@@ -218,10 +224,11 @@ configuración adicional del servidor.
 - Estados de **cargando** (esqueletos), **error** (con reintento) y **listo**.
 - Botón para actualizar los datos.
 
-### 7.9 Animaciones
+### 7.10 Animaciones
 
 - Animación de bienvenida (`IntroBienvenida`) con logo, órbitas y barra de progreso.
 - Aparición escalonada de secciones y tarjetas (`animaciones.css`).
+- Fondo decorado animado con brillos que se desplazan detrás del contenido.
 - Microinteracciones al pasar el ratón sobre tarjetas y botones.
 - Degradado animado en el banner promocional.
 - Se respeta `prefers-reduced-motion` para accesibilidad.
@@ -265,7 +272,7 @@ Se guarda en `localStorage`:
 | Requisito | Estado | Dónde |
 | --- | --- | --- |
 | React + CSS + TypeScript | ✅ | Todo el proyecto |
-| Mínimo 5 páginas | ✅ | 8 páginas |
+| Mínimo 5 páginas | ✅ | 7 páginas |
 | Mínimo 10 componentes | ✅ | 12 componentes |
 | Página principal y complementarias con menú | ✅ | `rutas.ts`, `BarraNavegacion` |
 | Navegabilidad en todas las páginas | ✅ | Barra superior y pie |
@@ -276,7 +283,7 @@ Se guarda en `localStorage`:
 | Banner, menú, sección de información y pie | ✅ | Inicio y layout general |
 | Galería de fotos con características | ✅ | `#/galeria` |
 | Mapa geográfico de la empresa | ✅ | `MapaUbicacion` en `#/contacto` |
-| Formulario y manejo de listas con imágenes | ✅ | Contacto, catálogo y galería |
+| Formulario y manejo de listas con imágenes | ✅ | Contacto, inicio, ofertas y galería |
 | Información desde una API | ✅ | `#/novedades` (DummyJSON) |
 | Animaciones y animación de bienvenida | ✅ | `intro.css`, `animaciones.css` |
 | Documentación | ✅ | Este archivo |
@@ -296,6 +303,10 @@ Se guarda en `localStorage`:
 | `feat(paginas)` | Banner principal, búsqueda de catálogo y traducción completa |
 | `feat(animaciones)` | Animaciones globales y ajustes responsive |
 | `docs` | Documentación del proyecto |
+| `fix(rutas)` | Limpieza de referencias y estilos de la página de catálogo eliminada |
+| `feat(imagenes)` | Imágenes reales en las tarjetas de celulares |
+| `fix(mapa)` | Mapa y datos de contacto en Potosí, Bolivia |
+| `feat(estilos)` | Fondo animado, mayor contraste y corrección de desbordes |
 
 ---
 
