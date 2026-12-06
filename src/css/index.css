@@ -13,7 +13,7 @@ body,
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--tipografia-base);
   background-color: var(--bg-pagina);
   color: var(--texto-principal);
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -44,15 +44,94 @@ a {
 
 .pie-pagina {
   border-top: 1px solid var(--borde-suave);
-  padding: 20px;
-  text-align: center;
+  background-color: var(--bg-superficie);
   color: var(--texto-secundario);
   font-size: 0.875rem;
-  transition: border-color 0.3s ease, color 0.3s ease;
+  transition: background-color 0.3s ease, border-color 0.3s ease,
+    color 0.3s ease;
 }
 
-.pie-pagina p {
+.pie-pagina__contenido {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 32px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 40px 20px 28px;
+}
+
+.pie-pagina__logo {
+  color: var(--texto-principal);
+  font-size: 1.15rem;
+}
+
+.pie-pagina__marca p {
+  margin: 8px 0 0;
+  max-width: 34ch;
+  line-height: 1.6;
+}
+
+.pie-pagina__columna h3 {
+  margin: 0 0 12px;
+  color: var(--texto-principal);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pie-pagina__columna ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pie-pagina__columna a {
+  color: var(--texto-secundario);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.pie-pagina__columna a:hover {
+  color: var(--acento-principal);
+}
+
+.pie-pagina__legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 20px 24px;
+  border-top: 1px solid var(--borde-suave);
+  font-size: 0.8rem;
+}
+
+.pie-pagina__legal p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .pie-pagina__contenido {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pie-pagina__marca {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .pie-pagina__contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .pie-pagina__legal {
+    flex-direction: column;
+  }
 }
 
 .boton {

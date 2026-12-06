@@ -1,4 +1,5 @@
 import { BarraNavegacion } from './componentes/barra-navegacion'
+import { PiePagina } from './componentes/pie-pagina'
 import { useRuta } from './hooks/useRuta'
 import { Catalogo } from './paginas/catalogo/Catalogo'
 import { Configuracion } from './paginas/configuracion/Configuracion'
@@ -23,9 +24,7 @@ function App() {
         {ruta === 'configuracion' && <Configuracion />}
       </main>
 
-      <footer className="pie-pagina">
-        <p>© 2026 HexaMobile. Todos los derechos reservados.</p>
-      </footer>
+      <PiePagina navegar={navegar} />
     </>
   )
 }

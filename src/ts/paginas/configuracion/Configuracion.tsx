@@ -1,7 +1,12 @@
 import { useState } from 'react'
+import { SelectorIdioma } from '../../componentes/selector-idioma'
+import { SelectorTamano } from '../../componentes/selector-tamano'
+import { SelectorTipografia } from '../../componentes/selector-tipografia'
 import { SelectorTema } from '../../componentes/slector-tema'
+import { usePreferencias } from '../../contextos/contextoPreferencias'
 
 export function Configuracion() {
+  const { t } = usePreferencias()
   const [notificaciones, setNotificaciones] = useState(true)
   const [promociones, setPromociones] = useState(false)
   const [guardado, setGuardado] = useState(false)
@@ -9,23 +14,45 @@ export function Configuracion() {
   return (
     <div className="pagina">
       <header className="pagina__encabezado">
-        <h1>Configuración</h1>
-        <p>Personaliza la apariencia y tus preferencias de la tienda.</p>
+        <h1>{t('config.titulo')}</h1>
+        <p>{t('config.descripcion')}</p>
       </header>
 
-      <section className="seccion configuracion-bloque configuracion-bloque--tema">
+      <section className="seccion">
         <div>
-          <h2>Tema de la interfaz</h2>
-          <p>
-            Elige el tema que prefieras. Se aplica al instante y se guarda en tu
-            dispositivo.
-          </p>
+          <h2>{t('config.apariencia')}</h2>
+          <p className="texto-largo">{t('config.aparienciaDesc')}</p>
         </div>
-        <SelectorTema />
+
+        <div className="configuracion-rejilla">
+          <article className="configuracion-bloque">
+            <h3>{t('config.tema')}</h3>
+            <p>{t('config.temaDesc')}</p>
+            <SelectorTema />
+          </article>
+
+          <article className="configuracion-bloque">
+            <h3>{t('config.idioma')}</h3>
+            <p>{t('config.idiomaDesc')}</p>
+            <SelectorIdioma />
+          </article>
+
+          <article className="configuracion-bloque">
+            <h3>{t('config.tipografia')}</h3>
+            <p>{t('config.tipografiaDesc')}</p>
+            <SelectorTipografia />
+          </article>
+
+          <article className="configuracion-bloque">
+            <h3>{t('config.tamano')}</h3>
+            <p>{t('config.tamanoDesc')}</p>
+            <SelectorTamano />
+          </article>
+        </div>
       </section>
 
       <section className="seccion configuracion-bloque">
-        <h2>Preferencias</h2>
+        <h2>{t('config.preferencias')}</h2>
         <label className="interruptor">
           <input
             type="checkbox"
@@ -35,7 +62,7 @@ export function Configuracion() {
               setGuardado(false)
             }}
           />
-          <span>Recibir notificaciones de pedidos</span>
+          <span>{t('config.notificaciones')}</span>
         </label>
         <label className="interruptor">
           <input
@@ -46,18 +73,18 @@ export function Configuracion() {
               setGuardado(false)
             }}
           />
-          <span>Recibir promociones por correo</span>
+          <span>{t('config.promociones')}</span>
         </label>
         <button
           type="button"
           className="boton boton--primario"
           onClick={() => setGuardado(true)}
         >
-          Guardar preferencias
+          {t('config.guardar')}
         </button>
         {guardado && (
           <p className="formulario__exito" role="status">
-            Preferencias guardadas.
+            {t('config.guardado')}
           </p>
         )}
       </section>

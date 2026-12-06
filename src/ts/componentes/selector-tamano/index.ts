@@ -1,0 +1,1 @@
+export { SelectorTamano } from './SelectorTamano'

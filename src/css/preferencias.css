@@ -1,0 +1,146 @@
+/*========================================
+  Preferencias globales de tipografía y tamaño
+========================================*/
+:root {
+  --tipografia-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html[data-tipografia='sistema'] {
+  --tipografia-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html[data-tipografia='serif'] {
+  --tipografia-base: Georgia, 'Times New Roman', Times, serif;
+}
+
+html[data-tipografia='mono'] {
+  --tipografia-base: 'Cascadia Code', 'JetBrains Mono', 'Courier New', monospace;
+}
+
+html[data-tipografia='redondeada'] {
+  --tipografia-base: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif;
+}
+
+html[data-tamano='pequeno'] {
+  font-size: 14px;
+}
+
+html[data-tamano='medio'] {
+  font-size: 15px;
+}
+
+html[data-tamano='normal'] {
+  font-size: 16px;
+}
+
+html[data-tamano='grande'] {
+  font-size: 18px;
+}
+
+html[data-tamano='extragrande'] {
+  font-size: 20px;
+}
+
+/*========================================
+  Selectores genéricos de preferencias
+========================================*/
+.selector-grupo {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid var(--borde-suave);
+  border-radius: 16px;
+  background-color: var(--bg-pagina);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.selector-grupo__opcion {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 12px;
+  background-color: transparent;
+  color: var(--texto-secundario);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.selector-grupo__opcion:hover {
+  color: var(--texto-principal);
+  background-color: color-mix(in srgb, var(--acento-principal) 12%, transparent);
+}
+
+.selector-grupo__opcion:focus-visible {
+  outline: 2px solid var(--acento-principal);
+  outline-offset: 2px;
+}
+
+.selector-grupo__opcion--activa {
+  background-color: var(--acento-principal);
+  color: var(--blanco);
+}
+
+.selector-grupo__opcion--activa:hover {
+  background-color: var(--acento-hover);
+  color: var(--blanco);
+}
+
+.selector-grupo--tamano {
+  align-items: stretch;
+}
+
+.selector-grupo--tamano .selector-grupo__opcion {
+  flex-direction: column;
+  gap: 2px;
+  min-width: 64px;
+}
+
+.selector-grupo__muestra {
+  line-height: 1;
+  font-weight: 800;
+}
+
+.selector-grupo__muestra--pequeno {
+  font-size: 0.75rem;
+}
+
+.selector-grupo__muestra--medio {
+  font-size: 0.9rem;
+}
+
+.selector-grupo__muestra--normal {
+  font-size: 1.05rem;
+}
+
+.selector-grupo__muestra--grande {
+  font-size: 1.25rem;
+}
+
+.selector-grupo__muestra--extragrande {
+  font-size: 1.5rem;
+}
+
+.selector-grupo__etiqueta {
+  font-size: 0.7rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.selector-grupo--idioma .selector-grupo__opcion {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 480px) {
+  .selector-grupo {
+    width: 100%;
+    justify-content: center;
+  }
+}

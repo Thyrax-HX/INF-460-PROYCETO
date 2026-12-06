@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react'
+import type { ClaveTraduccion } from '../i18n/traducciones'
 
 export type Tema = 'claro' | 'oscuro' | 'neon'
 
@@ -9,10 +10,10 @@ export type ContextoTemaValor = {
 
 export const TemaContexto = createContext<ContextoTemaValor | null>(null)
 
-export const TEMAS_DISPONIBLES: { valor: Tema; etiqueta: string }[] = [
-  { valor: 'claro', etiqueta: 'Claro' },
-  { valor: 'oscuro', etiqueta: 'Oscuro' },
-  { valor: 'neon', etiqueta: 'Neón' },
+export const TEMAS_DISPONIBLES: { valor: Tema; clave: ClaveTraduccion }[] = [
+  { valor: 'claro', clave: 'tema.claro' },
+  { valor: 'oscuro', clave: 'tema.oscuro' },
+  { valor: 'neon', clave: 'tema.neon' },
 ]
 
 export function useTema(): ContextoTemaValor {

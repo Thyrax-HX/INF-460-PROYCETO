@@ -512,3 +512,25 @@
     grid-template-columns: 1fr;
   }
 }
+
+.configuracion-rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.configuracion-rejilla .configuracion-bloque {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.configuracion-bloque h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.configuracion-bloque .selector-grupo,
+.configuracion-bloque .selector-tema {
+  margin-top: 4px;
+}

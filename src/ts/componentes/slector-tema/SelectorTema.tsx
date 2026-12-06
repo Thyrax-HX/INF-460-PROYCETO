@@ -1,11 +1,17 @@
+import { usePreferencias } from '../../contextos/contextoPreferencias'
 import { TEMAS_DISPONIBLES, useTema } from '../../contextos/contextoTema'
 
 export function SelectorTema() {
   const { tema, cambiarTema } = useTema()
+  const { t } = usePreferencias()
 
   return (
-    <div className="selector-tema" role="group" aria-label="Seleccionar tema">
-      {TEMAS_DISPONIBLES.map(({ valor, etiqueta }) => {
+    <div
+      className="selector-tema"
+      role="group"
+      aria-label={t('a11y.grupoTema')}
+    >
+      {TEMAS_DISPONIBLES.map(({ valor, clave }) => {
         const activo = tema === valor
         return (
           <button
@@ -23,7 +29,7 @@ export function SelectorTema() {
               className={`selector-tema__muestra selector-tema__muestra--${valor}`}
               aria-hidden="true"
             />
-            <span>{etiqueta}</span>
+            <span>{t(clave)}</span>
           </button>
         )
       })}

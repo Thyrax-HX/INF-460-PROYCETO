@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import logo from '../../../assets/icon.png'
+import { usePreferencias } from '../../contextos/contextoPreferencias'
 import { RUTAS } from '../../navegacion/rutas'
 import type { Ruta } from '../../navegacion/rutas'
+import { SelectorIdioma } from '../selector-idioma'
 import { SelectorTema } from '../slector-tema'
 
 type Props = {
@@ -11,6 +13,7 @@ type Props = {
 
 export function BarraNavegacion({ ruta, navegar }: Props) {
   const [menuAbierto, setMenuAbierto] = useState(false)
+  const { t } = usePreferencias()
 
   const irA = (destino: Ruta) => {
     navegar(destino)
@@ -23,7 +26,7 @@ export function BarraNavegacion({ ruta, navegar }: Props) {
         <a
           className="barra-navegacion__marca"
           href="#/inicio"
-          aria-label="HexaMobile, ir al inicio"
+          aria-label={t('a11y.marca')}
           onClick={(evento) => {
             evento.preventDefault()
             irA('inicio')
@@ -38,7 +41,7 @@ export function BarraNavegacion({ ruta, navegar }: Props) {
           className="barra-navegacion__alternar"
           aria-expanded={menuAbierto}
           aria-controls="menu-principal"
-          aria-label={menuAbierto ? 'Cerrar menú' : 'Abrir menú'}
+          aria-label={menuAbierto ? t('a11y.cerrarMenu') : t('a11y.abrirMenu')}
           onClick={() => setMenuAbierto((abierto) => !abierto)}
         >
           <span className="barra-navegacion__linea" />
@@ -53,7 +56,7 @@ export function BarraNavegacion({ ruta, navegar }: Props) {
               ? 'barra-navegacion__menu barra-navegacion__menu--abierto'
               : 'barra-navegacion__menu'
           }
-          aria-label="Navegación principal"
+          aria-label={t('a11y.navPrincipal')}
         >
           {RUTAS.map(({ id, etiqueta }) => (
             <a
@@ -70,11 +73,12 @@ export function BarraNavegacion({ ruta, navegar }: Props) {
                 irA(id)
               }}
             >
-              {etiqueta}
+              {t(etiqueta)}
             </a>
           ))}
 
-          <div className="barra-navegacion__tema">
+          <div className="barra-navegacion__controles">
+            <SelectorIdioma />
             <SelectorTema />
           </div>
         </nav>
