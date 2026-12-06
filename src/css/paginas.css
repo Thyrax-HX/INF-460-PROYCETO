@@ -83,6 +83,52 @@
   );
 }
 
+.tarjeta-celular__favorito {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--borde-suave);
+  border-radius: 50%;
+  background: var(--bg-superficie);
+  color: var(--texto-principal);
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: transform .2s ease, color .2s ease;
+}
+
+.tarjeta-celular__favorito:hover { transform: scale(1.1); }
+.tarjeta-celular__favorito--activo { color: var(--estado-error); }
+.tarjeta-celular__accion { width: 100%; margin-top: 6px; }
+
+.filtros-ofertas {
+  display: grid;
+  grid-template-columns: minmax(200px, 2fr) repeat(2, minmax(140px, 1fr)) auto;
+  gap: 12px;
+  align-items: end;
+  padding: 18px;
+  border: 1px solid var(--borde-suave);
+  border-radius: 18px;
+  background: var(--bg-superficie);
+}
+.filtros-ofertas label { display: flex; flex-direction: column; gap: 6px; color: var(--texto-secundario); font-size: .85rem; font-weight: 600; }
+.filtros-ofertas input, .filtros-ofertas select { width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid var(--borde-suave); border-radius: 10px; background: var(--bg-pagina); color: var(--texto-principal); font: inherit; }
+.ofertas-vacias { padding: 28px; border: 1px dashed var(--borde-suave); border-radius: 16px; color: var(--texto-secundario); text-align: center; }
+
+.modal-producto__fondo { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 20px; background: rgba(0,0,0,.62); }
+.modal-producto { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; width: min(720px, 100%); padding: 24px; border-radius: 22px; background: var(--bg-superficie); color: var(--texto-principal); box-shadow: 0 24px 80px rgba(0,0,0,.3); }
+.modal-producto > img { width: 100%; height: 260px; border-radius: 14px; object-fit: cover; }
+.modal-producto h2 { margin: 14px 0 8px; }
+.modal-producto p { color: var(--texto-secundario); line-height: 1.6; }
+.modal-producto strong { font-size: 1.35rem; }
+.modal-producto__ahorro { color: var(--estado-exito) !important; font-weight: 700; }
+.modal-producto__cerrar { position: absolute; top: 10px; right: 10px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--bg-pagina); color: var(--texto-principal); font-size: 1.5rem; cursor: pointer; }
+
+@media (max-width: 760px) { .filtros-ofertas { grid-template-columns: 1fr 1fr; } .filtros-ofertas__busqueda { grid-column: 1 / -1; } }
+@media (max-width: 520px) { .modal-producto { grid-template-columns: 1fr; gap: 12px; max-height: 90vh; overflow: auto; } .modal-producto > img { height: 190px; } }
+
 .tarjeta-celular__imagen {
   width: 100%;
   height: 100%;
