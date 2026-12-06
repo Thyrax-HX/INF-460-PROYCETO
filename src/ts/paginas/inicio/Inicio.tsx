@@ -22,7 +22,6 @@ export function Inicio({ navegar }: Props) {
           <button
             type="button"
             className="enlace-boton"
-            onClick={() => navegar('catalogo')}
           >
             {t('inicio.verTodos')}
           </button>

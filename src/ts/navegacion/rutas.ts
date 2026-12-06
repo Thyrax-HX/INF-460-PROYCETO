@@ -1,6 +1,5 @@
 export const RUTAS = [
   { id: 'inicio', etiqueta: 'nav.inicio' },
-  { id: 'catalogo', etiqueta: 'nav.catalogo' },
   { id: 'ofertas', etiqueta: 'nav.ofertas' },
   { id: 'galeria', etiqueta: 'nav.galeria' },
   { id: 'novedades', etiqueta: 'nav.novedades' },

@@ -2,7 +2,6 @@ import { BarraNavegacion } from './componentes/barra-navegacion'
 import { IntroBienvenida } from './componentes/intro-bienvenida'
 import { PiePagina } from './componentes/pie-pagina'
 import { useRuta } from './hooks/useRuta'
-import { Catalogo } from './paginas/catalogo/Catalogo'
 import { Configuracion } from './paginas/configuracion/Configuracion'
 import { Contacto } from './paginas/contacto/Contacto'
 import { Galeria } from './paginas/galeria/Galeria'
@@ -21,7 +20,6 @@ function App() {
 
       <main className="contenido-principal">
         {ruta === 'inicio' && <Inicio navegar={navegar} />}
-        {ruta === 'catalogo' && <Catalogo />}
         {ruta === 'ofertas' && <Ofertas />}
         {ruta === 'galeria' && <Galeria />}
         {ruta === 'novedades' && <Novedades />}

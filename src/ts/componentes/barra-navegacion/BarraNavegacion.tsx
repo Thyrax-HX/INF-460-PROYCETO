@@ -4,7 +4,6 @@ import { usePreferencias } from '../../contextos/contextoPreferencias'
 import { RUTAS } from '../../navegacion/rutas'
 import type { Ruta } from '../../navegacion/rutas'
 import { SelectorIdioma } from '../selector-idioma'
-import { SelectorTema } from '../slector-tema'
 
 type Props = {
   ruta: Ruta
@@ -79,7 +78,6 @@ export function BarraNavegacion({ ruta, navegar }: Props) {
 
           <div className="barra-navegacion__controles">
             <SelectorIdioma />
-            <SelectorTema />
           </div>
         </nav>
       </div>
