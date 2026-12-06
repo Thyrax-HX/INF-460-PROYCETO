@@ -1,4 +1,5 @@
 import { BarraNavegacion } from './componentes/barra-navegacion'
+import { IntroBienvenida } from './componentes/intro-bienvenida'
 import { PiePagina } from './componentes/pie-pagina'
 import { useRuta } from './hooks/useRuta'
 import { Catalogo } from './paginas/catalogo/Catalogo'
@@ -13,6 +14,7 @@ function App() {
 
   return (
     <>
+      <IntroBienvenida />
       <BarraNavegacion ruta={ruta} navegar={navegar} />
 
       <main className="contenido-principal">
