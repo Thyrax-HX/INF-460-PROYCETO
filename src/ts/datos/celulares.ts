@@ -7,7 +7,7 @@ export type Celular = {
   camara: string
   bateria: string
   almacenamiento: string
-  color: 'azul' | 'gris' | 'negro' | 'verde' | 'purpura' | 'blanco' | 'rosa'
+  imagen: string
 }
 
 export const CELULARES: Celular[] = [
@@ -19,7 +19,8 @@ export const CELULARES: Celular[] = [
     camara: '48 MP',
     bateria: '3274 mAh',
     almacenamiento: '256 GB',
-    color: 'azul',
+    imagen:
+      'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'galaxy-s24',
@@ -29,7 +30,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP',
     bateria: '4000 mAh',
     almacenamiento: '256 GB',
-    color: 'gris',
+    imagen:
+      'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'xiaomi-14',
@@ -39,7 +41,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP Leica',
     bateria: '4610 mAh',
     almacenamiento: '256 GB',
-    color: 'negro',
+    imagen:
+      'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'pixel-8',
@@ -49,7 +52,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP',
     bateria: '4575 mAh',
     almacenamiento: '128 GB',
-    color: 'verde',
+    imagen:
+      'https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'edge-50-pro',
@@ -59,7 +63,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP',
     bateria: '4500 mAh',
     almacenamiento: '256 GB',
-    color: 'purpura',
+    imagen:
+      'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'oneplus-12',
@@ -69,7 +74,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP Hasselblad',
     bateria: '5400 mAh',
     almacenamiento: '256 GB',
-    color: 'negro',
+    imagen:
+      'https://images.unsplash.com/photo-1567581935884-3349723552ca?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'galaxy-a55',
@@ -79,7 +85,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP',
     bateria: '5000 mAh',
     almacenamiento: '128 GB',
-    color: 'azul',
+    imagen:
+      'https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'iphone-13',
@@ -90,7 +97,8 @@ export const CELULARES: Celular[] = [
     camara: '12 MP',
     bateria: '3227 mAh',
     almacenamiento: '128 GB',
-    color: 'blanco',
+    imagen:
+      'https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'redmi-note-13-pro',
@@ -101,7 +109,8 @@ export const CELULARES: Celular[] = [
     camara: '200 MP',
     bateria: '5100 mAh',
     almacenamiento: '256 GB',
-    color: 'verde',
+    imagen:
+      'https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=700&q=80',
   },
   {
     id: 'moto-g84',
@@ -112,7 +121,8 @@ export const CELULARES: Celular[] = [
     camara: '50 MP',
     bateria: '5000 mAh',
     almacenamiento: '256 GB',
-    color: 'rosa',
+    imagen:
+      'https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=700&q=80',
   },
 ]
 

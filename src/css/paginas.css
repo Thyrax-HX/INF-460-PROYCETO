@@ -71,65 +71,41 @@
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }
 
-.tarjeta-celular__telefono {
+.tarjeta-celular__marco {
   position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  height: 180px;
-  padding: 16px;
-  color: rgba(255, 255, 255, 0.85);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--acento-principal) 22%, var(--bg-superficie)),
+    var(--bg-superficie)
+  );
 }
 
-.tarjeta-celular__telefono::before {
-  content: '';
-  position: absolute;
-  bottom: 14px;
-  left: 50%;
-  width: 78px;
-  height: 140px;
-  border: 2px solid rgba(255, 255, 255, 0.35);
-  border-radius: 18px;
-  background-color: rgba(255, 255, 255, 0.14);
-  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.08);
-  transform: translateX(-50%);
+.tarjeta-celular__imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.tarjeta-celular:hover .tarjeta-celular__imagen {
+  transform: scale(1.07);
 }
 
 .tarjeta-celular__marca {
-  position: relative;
-  z-index: 1;
-}
-
-.tarjeta-celular__telefono--azul {
-  background: linear-gradient(160deg, #3b4bff, #0a0a2a);
-}
-
-.tarjeta-celular__telefono--gris {
-  background: linear-gradient(160deg, #8a8a8a, #2c2c2c);
-}
-
-.tarjeta-celular__telefono--negro {
-  background: linear-gradient(160deg, #3a3a3a, #0a0a0a);
-}
-
-.tarjeta-celular__telefono--verde {
-  background: linear-gradient(160deg, #2ecc71, #0b3d2e);
-}
-
-.tarjeta-celular__telefono--purpura {
-  background: linear-gradient(160deg, #9b59b6, #2a0f3a);
-}
-
-.tarjeta-celular__telefono--blanco {
-  background: linear-gradient(160deg, #d9d9d9, #7a7a7a);
-}
-
-.tarjeta-celular__telefono--rosa {
-  background: linear-gradient(160deg, #ff4ba3, #3b0f3a);
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: color-mix(in srgb, var(--bg-pagina) 82%, transparent);
+  color: var(--texto-principal);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(4px);
 }
 
 .tarjeta-celular__contenido {

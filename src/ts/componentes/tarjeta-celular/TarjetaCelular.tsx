@@ -1,9 +1,11 @@
+import { useState } from 'react'
 import { usePreferencias } from '../../contextos/contextoPreferencias'
 import { formatearPrecio } from '../../datos/celulares'
 import type { Celular } from '../../datos/celulares'
 
 export function TarjetaCelular({ celular }: { celular: Celular }) {
   const { t } = usePreferencias()
+  const [imagen, setImagen] = useState(celular.imagen)
 
   return (
     <article className="tarjeta-celular">
@@ -11,9 +13,16 @@ export function TarjetaCelular({ celular }: { celular: Celular }) {
         <span className="etiqueta-oferta">{t('etiqueta.oferta')}</span>
       )}
 
-      <div
-        className={`tarjeta-celular__telefono tarjeta-celular__telefono--${celular.color}`}
-      >
+      <div className="tarjeta-celular__marco">
+        <img
+          className="tarjeta-celular__imagen"
+          src={imagen}
+          alt={`${celular.marca} ${celular.modelo}`}
+          loading="lazy"
+          onError={() =>
+            setImagen(`https://picsum.photos/seed/${celular.id}/600/600`)
+          }
+        />
         <span className="tarjeta-celular__marca">{celular.marca}</span>
       </div>
 
