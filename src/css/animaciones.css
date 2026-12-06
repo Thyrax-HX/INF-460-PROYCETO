@@ -1,0 +1,206 @@
+/*========================================
+  Animaciones globales y microinteracciones
+========================================*/
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes aparecerArriba {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aparecerEscala {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes flotar {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes degradadoAnimado {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.pagina > * {
+  animation: aparecerArriba 0.55s ease both;
+}
+
+.pagina > *:nth-child(2) {
+  animation-delay: 0.08s;
+}
+
+.pagina > *:nth-child(3) {
+  animation-delay: 0.16s;
+}
+
+.pagina > *:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+.pagina > *:nth-child(5) {
+  animation-delay: 0.32s;
+}
+
+.pagina > *:nth-child(6) {
+  animation-delay: 0.4s;
+}
+
+.rejilla-celulares > *,
+.rejilla-api > *,
+.galeria > * {
+  animation: aparecerEscala 0.5s ease both;
+}
+
+.rejilla-celulares > *:nth-child(2),
+.rejilla-api > *:nth-child(2),
+.galeria > *:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.rejilla-celulares > *:nth-child(3),
+.rejilla-api > *:nth-child(3),
+.galeria > *:nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.rejilla-celulares > *:nth-child(4),
+.rejilla-api > *:nth-child(4),
+.galeria > *:nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+.rejilla-celulares > *:nth-child(5),
+.rejilla-api > *:nth-child(5),
+.galeria > *:nth-child(5) {
+  animation-delay: 0.24s;
+}
+
+.rejilla-celulares > *:nth-child(6),
+.rejilla-api > *:nth-child(6),
+.galeria > *:nth-child(6) {
+  animation-delay: 0.3s;
+}
+
+.beneficio,
+.valores article,
+.configuracion-bloque,
+.estadisticas div {
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease, background-color 0.3s ease;
+}
+
+.beneficio:hover,
+.valores article:hover,
+.configuracion-bloque:hover,
+.estadisticas div:hover {
+  transform: translateY(-4px);
+  border-color: var(--acento-principal);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+.banner-promo {
+  background-size: 200% 200%;
+  animation: degradadoAnimado 12s ease infinite;
+}
+
+.boton--primario {
+  position: relative;
+  overflow: hidden;
+}
+
+.boton--primario::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 70%
+  );
+  pointer-events: none;
+  transform: translateX(-120%);
+  transition: transform 0.6s ease;
+}
+
+.boton--primario:hover::after {
+  transform: translateX(120%);
+}
+
+/*========================================
+  Ajustes responsive adicionales
+========================================*/
+@media (max-width: 600px) {
+  .contenido-principal {
+    padding: 24px 16px 44px;
+  }
+
+  .pagina {
+    gap: 30px;
+  }
+
+  .banner-principal {
+    min-height: 360px;
+    border-radius: 22px;
+  }
+
+  .banner-promo {
+    padding: 22px;
+  }
+
+  .estadisticas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .banner-principal h1 {
+    font-size: 1.9rem;
+  }
+
+  .estadisticas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*========================================
+  Accesibilidad: respetar movimiento reducido
+========================================*/
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
