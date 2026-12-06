@@ -125,7 +125,7 @@ const es = {
   'contacto.exito': '¡Gracias! Hemos recibido tu mensaje.',
   'contacto.mapa': '¿Dónde estamos?',
   'contacto.mapaDesc':
-    'Visítanos en nuestra tienda física en el centro de la Ciudad de México.',
+    'Visítanos en nuestra tienda física en el centro de Potosí, Bolivia.',
   'contacto.verMapa': 'Abrir en OpenStreetMap',
 
   'config.titulo': 'Configuración',
@@ -282,7 +282,7 @@ const en: Record<ClaveTraduccion, string> = {
   'contacto.exito': 'Thank you! We have received your message.',
   'contacto.mapa': 'Where are we?',
   'contacto.mapaDesc':
-    'Visit our physical store in downtown Mexico City.',
+    'Visit our physical store in downtown Potosí, Bolivia.',
   'contacto.verMapa': 'Open in OpenStreetMap',
 
   'config.titulo': 'Settings',

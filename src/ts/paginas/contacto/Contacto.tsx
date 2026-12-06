@@ -8,8 +8,8 @@ export function Contacto() {
 
   const direccion =
     idioma === 'es'
-      ? 'Av. Tecnología 123, Ciudad de México'
-      : '123 Technology Ave, Mexico City'
+      ? 'Calle Bolívar 123, Centro, Potosí, Bolivia'
+      : '123 Bolivar St, Downtown, Potosí, Bolivia'
   const horario =
     idioma === 'es'
       ? 'Lunes a sábado, 9:00 a 19:00'
@@ -27,10 +27,10 @@ export function Contacto() {
           <h2>{t('contacto.datos')}</h2>
           <ul>
             <li>
-              <strong>{t('contacto.telefono')}:</strong> +52 55 1234 5678
+              <strong>{t('contacto.telefono')}:</strong> +591 2 622 1234
             </li>
             <li>
-              <strong>{t('contacto.correo')}:</strong> hola@hexamobile.mx
+              <strong>{t('contacto.correo')}:</strong> hola@hexamobile.bo
             </li>
             <li>
               <strong>{t('contacto.direccion')}:</strong> {direccion}

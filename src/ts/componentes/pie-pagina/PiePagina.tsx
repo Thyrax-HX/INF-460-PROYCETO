@@ -42,9 +42,9 @@ export function PiePagina({ navegar }: Props) {
         <div className="pie-pagina__columna">
           <h3>{t('footer.contacto')}</h3>
           <ul>
-            <li>hola@hexamobile.mx</li>
-            <li>+52 55 1234 5678</li>
-            <li>Av. Tecnología 123, CDMX</li>
+            <li>hola@hexamobile.bo</li>
+            <li>+591 2 622 1234</li>
+            <li>Centro, Potosí, Bolivia</li>
           </ul>
         </div>
       </div>

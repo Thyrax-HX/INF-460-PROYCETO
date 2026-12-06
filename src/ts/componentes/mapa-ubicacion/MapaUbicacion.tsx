@@ -1,10 +1,10 @@
 import { usePreferencias } from '../../contextos/contextoPreferencias'
 
 const URL_MAPA =
-  'https://www.openstreetmap.org/export/embed.html?bbox=-99.2050%2C19.3900%2C-99.1050%2C19.4600&layer=mapnik&marker=19.4326%2C-99.1332'
+  'https://www.openstreetmap.org/export/embed.html?bbox=-65.7750%2C-19.6050%2C-65.7300%2C-19.5750&layer=mapnik&marker=-19.5890%2C-65.7540'
 
 const URL_EXTERNA =
-  'https://www.openstreetmap.org/?mlat=19.4326&mlon=-99.1332#map=14/19.4326/-99.1332'
+  'https://www.openstreetmap.org/?mlat=-19.5890&mlon=-65.7540#map=16/-19.5890/-65.7540'
 
 export function MapaUbicacion() {
   const { t } = usePreferencias()
