@@ -1,11 +1,14 @@
+import { usePreferencias } from '../../contextos/contextoPreferencias'
 import { formatearPrecio } from '../../datos/celulares'
 import type { Celular } from '../../datos/celulares'
 
 export function TarjetaCelular({ celular }: { celular: Celular }) {
+  const { t } = usePreferencias()
+
   return (
     <article className="tarjeta-celular">
       {celular.precioAnterior !== undefined && (
-        <span className="etiqueta-oferta">Oferta</span>
+        <span className="etiqueta-oferta">{t('etiqueta.oferta')}</span>
       )}
 
       <div

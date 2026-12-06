@@ -1,0 +1,1 @@
+export { BannerPrincipal } from './BannerPrincipal'

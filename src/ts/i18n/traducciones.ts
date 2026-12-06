@@ -22,6 +22,9 @@ const es = {
   'a11y.galeria': 'Galería de fotos',
   'a11y.mapa': 'Mapa de ubicación',
   'a11y.intro': 'Animación de bienvenida',
+  'a11y.ordenar': 'Ordenar resultados',
+
+  'etiqueta.oferta': 'Oferta',
 
   'comun.cargando': 'Cargando…',
   'comun.reintentar': 'Reintentar',
@@ -195,6 +198,9 @@ const en: Record<ClaveTraduccion, string> = {
   'a11y.galeria': 'Photo gallery',
   'a11y.mapa': 'Location map',
   'a11y.intro': 'Welcome animation',
+  'a11y.ordenar': 'Sort results',
+
+  'etiqueta.oferta': 'Deal',
 
   'comun.cargando': 'Loading…',
   'comun.reintentar': 'Retry',
