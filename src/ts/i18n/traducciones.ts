@@ -92,6 +92,9 @@ const es = {
   'nosotros.cercania': 'Cercanía',
   'nosotros.cercaniaDesc':
     'Atención personalizada antes, durante y después de tu compra.',
+  'nosotros.creadores': 'Creadores del proyecto',
+  'nosotros.proyecto': 'Proyecto desarrollado para la materia INF 460.',
+  'nosotros.integrante': 'Integrante del equipo',
 
   'galeria.titulo': 'Galería',
   'galeria.descripcion':
@@ -249,6 +252,9 @@ const en: Record<ClaveTraduccion, string> = {
   'nosotros.cercania': 'Closeness',
   'nosotros.cercaniaDesc':
     'Personalized attention before, during and after your purchase.',
+  'nosotros.creadores': 'Project creators',
+  'nosotros.proyecto': 'Project developed for the INF 460 course.',
+  'nosotros.integrante': 'Team member',
 
   'galeria.titulo': 'Gallery',
   'galeria.descripcion':

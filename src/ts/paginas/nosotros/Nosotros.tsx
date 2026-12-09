@@ -51,6 +51,30 @@ export function Nosotros() {
           </article>
         </div>
       </section>
+
+      <section className="seccion seccion-creadores">
+        <div>
+          <span className="creadores__etiqueta">INF 460</span>
+          <h2>{t('nosotros.creadores')}</h2>
+          <p className="texto-largo">{t('nosotros.proyecto')}</p>
+        </div>
+        <div className="creadores__rejilla">
+          <article className="creador">
+            <span className="creador__iniciales" aria-hidden="true">JF</span>
+            <div>
+              <h3>José Emmanuel Fuertes Quispe</h3>
+              <p>{t('nosotros.integrante')}</p>
+            </div>
+          </article>
+          <article className="creador">
+            <span className="creador__iniciales" aria-hidden="true">DC</span>
+            <div>
+              <h3>Daniela Nicol Cuiza Sanchez</h3>
+              <p>{t('nosotros.integrante')}</p>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   )
 }
